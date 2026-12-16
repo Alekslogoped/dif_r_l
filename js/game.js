@@ -66,7 +66,7 @@ function confirmDialog(question,action){
 function rules(){
  let texts=['Покрути барабан.','Выбери карточку выпавшего цвета.','Назови предмет. На втором уровне опиши его.','Нажми на галочку, чтобы открыть часть рисунка.','Открой все карточки этого цвета и крути снова!','Когда откроется весь рисунок, раскрась его.'];
  let pics=['<i class="miniWheel">'+icon('spin')+'</i>','<i class="tile" style="--h:#ffdb34">'+art(1,3)+'</i>',icon('say'),icon('check'),art(1,12),icon('brush')];
- modal(btn('close','Закрыть','close')+'<h2>Помоги Лоре открыть секретную раскраску!</h2>'+texts.map((t,i)=>`<div class="step"><span>${pics[i]}</span>${i+1}. ${t}</div>`).join('')+'<h3>Нажми на «?», чтобы увидеть подсказку.</h3>','rules')
+ modal(btn('close','Закрыть','close')+'<h2>Помоги Лоре открыть секретную раскраску!</h2>'+texts.map((t,i)=>`<div class="step"><span>${pics[i]}</span>${i+1}. ${t}</div>`).join('')+'<h3>На первом уровне нажми «?», чтобы увидеть слово.</h3>','rules')
 }
 function cover(){
  view('cover',`<div class="sunbeams"></div><div class="foam" aria-hidden="true">${[[140,220,112],[795,96,56],[1050,503,61],[1790,300,70],[1550,85,39],[980,805,58],[132,750,66],[780,894,95],[1810,584,62],[840,55,70],[345,103,37]].map(([x,y,d],i)=>'<i style="left:'+x+'px;top:'+y+'px;width:'+d+'px;animation-delay:-'+i*.84+'s"></i>').join('')}</div>
@@ -141,7 +141,8 @@ function choose(b){
  AudioFX.play('pop');phase='focus';activeCard=b;
  const r=b.getBoundingClientRect(),s=stage.getBoundingClientRect();
  zoom=`translate(${(r.left+r.width/2-s.left)/scale-960}px,${(r.top+r.height/2-s.top)/scale-420}px) scale(${r.width/scale/820},${r.height/scale/680})`;
- modal(`<div class="tile big" style="--h:${COLORS[chosen]}">${image(info.image)}${btn('hint','Подсказка для педагога' ,'help','blue')}</div><span class="answer" hidden>${info.name}</span>${btn('ok','Открыть рисунок','check','lime')}`,'focus');
+ const showPhrase=info.level===2;
+ modal(`<div class="tile big" style="--h:${COLORS[chosen]}">${image(info.image)}${showPhrase?'':btn('hint','Подсказка для педагога','help','blue')}</div><span class="answer"${showPhrase?'':' hidden'}>${info.name}</span>${btn('ok','Открыть рисунок','check','lime')}`,'focus');
  b.style.visibility='hidden';AudioFX.play('swoosh');
  $('.big').animate([{transform:zoom},{transform:'none'}],{duration:415,easing:'cubic-bezier(.18,.8,.2,1)'})
 }
