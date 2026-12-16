@@ -1,0 +1,25 @@
+const GLYPHS={
+ play:'<path fill="currentColor" d="M15 11Q15 2 24 7L54 26Q62 32 54 38L24 57Q15 62 15 53Z"/>',
+ spin:'<path d="M52 25A21 21 0 1 0 52 40" stroke-width="8"/><path fill="currentColor" d="M54 9L54 26 37 26Z"/>',
+ home:'<path fill="#ffcb52" stroke="#ad5a28" d="M12 29V55H52V29L32 12Z"/><path fill="#ff5142" stroke="#bc3825" d="M4 28L32 5 60 28 55 34 32 16 9 34Z"/><path fill="#47c5f9" stroke="#965a31" d="M25 55V38Q32 32 39 38V55Z"/>',
+ full:'<path d="M9 24V9H24M40 9H55V24M55 40V55H40M24 55H9V40" stroke-width="8"/>',
+ exit:'<path d="M24 9V24H9M40 9V24H55M55 40H40V55M24 55V40H9" stroke-width="8"/>',
+ sound:'<path fill="currentColor" d="M6 24H17L32 11V53L17 40H6Z"/><path d="M42 23Q50 32 42 41M50 14Q66 32 50 50"/>',
+ mute:'<path fill="#8899aa" stroke="#8899aa" d="M6 24H17L32 11V53L17 40H6Z"/><path stroke="#eb4436" d="M43 24L58 40M43 40L58 24"/>',
+ music:'<path d="M21 48V17L52 9V40" stroke-width="7"/><g fill="currentColor"><ellipse cx="13" cy="49" rx="9" ry="6"/><ellipse cx="44" cy="41" rx="9" ry="6"/></g>',
+ check:'<path d="M9 33L25 49 56 15" stroke-width="10"/>',
+ close:'<path d="M14 14L50 50M14 50L50 14" stroke-width="9"/>',
+ help:'<path d="M18 22C19 1 58 6 44 28Q32 37 32 40M32 53V53.1" stroke-width="9"/>',
+ gallery:'<rect x="5" y="10" width="54" height="44" rx="6"/><circle cx="21" cy="24" r="4" fill="currentColor"/><path d="M8 47L20 35 28 42 42 26 58 43"/>',
+ fill:'<path fill="#78d6ff" stroke="#2268ad" d="M6 35L33 8 56 31H47L24 54Z"/><path stroke="#92532b" d="M26 28L12 13Q6 5 18 6L29 11"/><path fill="#138df9" stroke="#138df9" d="M53 41Q42 57 53 57Q64 57 53 41Z"/>',
+ brush:'<path fill="#ffad23" stroke="#ad5624" d="M20 37Q51 -1 58 6Q65 13 27 44Z"/><path fill="#9e50ff" stroke="#7532c6" d="M5 57C17 49 7 40 21 37Q34 37 29 49Q26 60 5 57Z"/>',
+ erase:'<path fill="#ff90a5" stroke="#ab4759" d="M6 40L39 7 58 26 28 56H22Z"/><path fill="white" stroke="#ae6974" d="M6 40L18 28 37 47 28 56H22Z"/>',
+ undo:'<path d="M9 27H34Q54 27 54 50M24 12L9 27 24 42" stroke-width="8"/>',
+ redo:'<path d="M55 27H30Q10 27 10 50M40 12L55 27 40 42" stroke-width="8"/>',
+ clear:'<path d="M14 17L18 56H46L50 17M8 16H56M24 15V7H40V15M27 28V45M37 28V45"/>',
+ save:'<path d="M32 6V41M17 27L32 42 47 27M8 43V55H56V43" stroke-width="7"/>',
+ next:'<path d="M23 10L45 32 23 54" stroke-width="9"/>',
+ back:'<path d="M41 10L19 32 41 54" stroke-width="9"/>',
+ say:'<path d="M6 26Q6 7 32 7T58 26T32 45L15 56 17 42Q6 39 6 26Z"/><path d="M19 26H20M32 26H33M45 26H46" stroke-width="7"/>'
+};
+function icon(name){return '<svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">'+GLYPHS[name]+'</svg>'}

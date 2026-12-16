@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="433" viewBox="0 0 480 433">
+<defs>
+ <radialGradient id="a" cy="20%" r="87%"><stop stop-color="white"/><stop offset=".36" stop-color="#ffe2f0"/><stop offset=".63" stop-color="#fcabae"/><stop offset=".89" stop-color="#ffdfbc"/><stop offset="1" stop-color="#ff86a9"/></radialGradient>
+ <linearGradient id="b" x2=".93" y2=".1"><stop stop-color="#c66594"/><stop offset=".5" stop-color="#fff2c2"/><stop offset="1" stop-color="#bf5795"/></linearGradient>
+ <path id="s" d="M240 411 Q172 425 141 409 Q99 399 85 331 Q21 314 36 251 Q-22 199 35 143 C1 94 50 22 111 40 Q142 -4 195 20 Q240 -10 285 20 Q338 -4 369 40 C430 22 479 94 445 143 Q502 199 444 251 Q459 314 395 331 Q381 399 339 409 Q308 425 240 411Z"/>
+</defs>
+<use href="#s" y="7" fill="#a84071" stroke="#8b4778" stroke-width="6"/>
+<use href="#s" fill="url(#a)" stroke="url(#b)" stroke-width="9"/>
+<use href="#s" fill="none" stroke="#fffbe2" stroke-width="5"/>
+<path d="M35 143Q143 242 196 387Q137 178 111 40Q195 162 225 390L195 20Q242 113 240 391Q238 113 285 20L255 390Q285 162 369 40Q343 178 284 387Q337 242 445 143Q325 302 300 379Q355 284 444 251Q355 306 328 395Q342 365 395 331M36 251Q125 284 180 379Q155 302 35 143M85 331Q138 365 152 395Q125 306 36 251" fill="white" opacity=".36" stroke="#fffbf2" stroke-width="4" stroke-linejoin="round"/>
+</svg>
